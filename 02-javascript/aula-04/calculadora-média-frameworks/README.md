@@ -2,8 +2,8 @@
 
 ## 1. Integrantes
 
-- Nome completo do integrante 1
-- Nome completo do integrante 2
+- Enzo Marques Montenegro Gurgel
+- Hiram Pessoa Carneiro
 
 ## 2. Sobre o projeto
 
