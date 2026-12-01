@@ -43,13 +43,13 @@ Para executar a aplicação, siga os passos:
 
 | Entrada ou ação | Resultado esperado | O que observamos |
 |---|---|---|
-| Notas 8 e 6 | Média 7,0 · Aprovado | Preencher após o teste. |
-| Notas 6,5 e 7 | Média 6,75 · Em recuperação | Preencher após o teste. |
-| Notas 0 e 10 | Média 5,0 · Em recuperação | Preencher após o teste. |
-| Notas 11 e 8 | O navegador indica que 11 excede o limite. | Preencher após o teste. |
-| Primeiro campo vazio e 8 | O navegador solicita o preenchimento. | Preencher após o teste. |
-| Alterar uma nota depois de calcular | A mensagem anterior desaparece. | Preencher após o teste. |
-| Diminuir e ampliar a janela | Os campos passam de uma coluna para duas a partir de 768 px. | Preencher após o teste. |
+| Notas 8 e 6 | Média 7,0 · Aprovado | A média exibida foi 7,0, acompanhada da mensagem "Aprovado", conforme esperado. |
+| Notas 6,5 e 7 | Média 6,75 · Em recuperação | A média exibida foi 6,75, acompanhada da mensagem "Em recuperação", conforme esperado. |
+| Notas 0 e 10 | Média 5,0 · Em recuperação | A média exibida foi 5,0, acompanhada da mensagem "Em recuperação", conforme esperado. |
+| Notas 11 e 8 | O navegador indica que 11 excede o limite. | O navegador impediu a validação da nota 11 e exibiu o aviso "O valor deve ser menor ou igual a 10". |
+| Primeiro campo vazio e 8 | O navegador solicita o preenchimento. | O navegador impediu o cálculo e exibiu o aviso "Preencha este campo", indicando que a primeira nota é obrigatória. |
+| Alterar uma nota depois de calcular | A mensagem anterior desaparece. | Ao alterar o valor de um dos campos após o cálculo, a mensagem anterior deixou de ser exibida, indicando que o resultado é atualizado ou removido após a alteração. |
+| Diminuir e ampliar a janela | Os campos passam de uma coluna para duas a partir de 768 px. | Em uma tela mais estreita, os campos ficaram organizados em uma coluna; em uma tela mais larga, passaram a ser exibidos lado a lado, conforme o comportamento responsivo esperado. |
 
 ## 6. Responsividade
 
@@ -66,7 +66,7 @@ Abaixo será adicionada uma captura de tela da aplicação em uma janela estreit
 
 **Imagem do projeto:**
 
-Adicionar aqui a captura de tela.
+![Imagem do Projeto](evidencias/teste-01.png)
 
 ## 8. Considerações finais
 
