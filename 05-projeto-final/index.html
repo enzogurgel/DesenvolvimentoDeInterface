@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revisão Prova de Interfaces</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="shell">
+        <p class="role">Portifólio · Desenvolvimento de Interfaces</p>
+        <h1>Enzo Gurgel</h1>
+        <h3>Estudante de ADS que está no 2º Semestre no UniCEUB</h3>
+        <a href="#projetos">Ver Projetos</a>
+      </div>
+    </header>
+    <main class="shell">
+      <section id="projetos">
+        <h2>Projetos</h2>
+        <div class="filters">
+          <div>
+            <label for="busca">Buscar Projeto</label>
+            <input type="search" id="busca" placeholder="Ex. Python" />
+          </div>
+          <div>
+            <label for="categoria">Categoria</label>
+            <select id="categoria">
+              <option value="">Todas</option>
+              <option>Web</option>
+              <option>Automação</option>
+              <option>Dados</option>
+            </select>
+          </div>
+          <button id="limpar" type="button">Limpar Filtros</button>
+        </div>
+        <p id="status" class="status" role="status">6 projetos encontrados</p>
+        <div id="lista" class="grid">
+          <article class="project" data-categoria="Web">
+            <p class="category">Web</p>
+            <h3>Calculadora de Média</h3>
+            <p>
+              Validação de notas e cálculo de aprovação em um formulário
+              responsivo.
+            </p>
+            <p class="stack">HTML · Bootstrap · Vue</p>
+          </article>
+          <article class="project" data-categoria="Dados">
+            <p class="category">Dados</p>
+            <h3>Painel de evasão</h3>
+            <p>
+              Visualização de indicadores acadêmicos por semestre e por curso.
+            </p>
+            <p class="stack">Python · Pandas · Plotly</p>
+          </article>
+
+          <article class="project" data-categoria="Automação">
+            <p class="category">Automação</p>
+            <h3>Organizador de acervo</h3>
+            <p>Classificação de arquivos e geração de um inventário em CSV.</p>
+            <p class="stack">Python · CSV</p>
+          </article>
+
+          <article class="project" data-categoria="Web">
+            <p class="category">Web</p>
+            <h3>Vitrine de projetos</h3>
+            <p>Catálogo responsivo com busca e seleção por categoria.</p>
+            <p class="stack">HTML · CSS · JavaScript</p>
+          </article>
+
+          <article class="project" data-categoria="Dados">
+            <p class="category">Dados</p>
+            <h3>Análise de atendimentos</h3>
+            <p>
+              Tratamento de registros para identificar horários de maior
+              demanda.
+            </p>
+            <p class="stack">Python · Pandas</p>
+          </article>
+
+          <article class="project" data-categoria="Automação">
+            <p class="category">Automação</p>
+            <h3>Relatório semanal</h3>
+            <p>
+              Consolidação de dados de planilhas em um resumo de acompanhamento.
+            </p>
+            <p class="stack">Python · OpenPyXL</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p class="shell">Enzo Gurgel · Portfólio demonstrativo · Tel: +55 61 98122-6604 </p>
+    </footer>
+  </body>
+</html>
